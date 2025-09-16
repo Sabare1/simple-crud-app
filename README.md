@@ -1,1 +1,1 @@
-This is a project, done while following a tutorial from freecodecamp on "CRUD API tutorial" and to showcase my progress to recuriters, also for my future reference
+A simple crud application implemented using node.js and express.js, with mongoDB as a database to store and retrieve data.
